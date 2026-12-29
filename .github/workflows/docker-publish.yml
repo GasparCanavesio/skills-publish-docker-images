@@ -24,4 +24,3 @@ jobs:
         run: |
           docker build . --tag ghcr.io/gasparcanavesio/skills-publish-docker-images/stackoverflown:main
           docker push ghcr.io/gasparcanavesio/skills-publish-docker-images/stackoverflown:main
-          
